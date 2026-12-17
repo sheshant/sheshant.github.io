@@ -135,6 +135,8 @@ export const GROUPS: Group[] = [
   },
 ];
 
+export const ANDROID_APK = "https://github.com/sheshant/games/releases/latest/download/snakes-ladders.apk";
+
 export const GAMES = [
   {
     href: "/games/snakes-ladders",

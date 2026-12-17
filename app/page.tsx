@@ -1,4 +1,4 @@
-import { GAMES, GITHUB, GROUPS, type Project, type Route } from "@/lib/projects";
+import { ANDROID_APK, GAMES, GITHUB, GROUPS, type Project, type Route } from "@/lib/projects";
 import styles from "./page.module.css";
 
 // Starforge's matter, from dust to galaxy, as a tile strip for its card.
@@ -80,6 +80,10 @@ export default function Home() {
             </a>
           ))}
         </div>
+        <p className={styles.appNote}>
+          Snakes &amp; Ladders is also an Android app. <a href={ANDROID_APK}>Download the APK</a> (9.5 MB) on your
+          phone and open it to install.
+        </p>
       </section>
 
       <section className={styles.section} aria-labelledby="projects">
