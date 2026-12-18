@@ -136,6 +136,7 @@ export const GROUPS: Group[] = [
 ];
 
 export const ANDROID_APK = "https://github.com/sheshant/games/releases/latest/download/snakes-ladders.apk";
+export const TAASH_APK = "https://github.com/sheshant/cards/releases/latest/download/taash.apk";
 
 export const GAMES = [
   {

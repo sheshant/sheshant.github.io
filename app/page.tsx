@@ -1,4 +1,4 @@
-import { ANDROID_APK, GAMES, GITHUB, GROUPS, type Project, type Route } from "@/lib/projects";
+import { ANDROID_APK, GAMES, TAASH_APK, GITHUB, GROUPS, type Project, type Route } from "@/lib/projects";
 import styles from "./page.module.css";
 
 // Starforge's matter, from dust to galaxy, as a tile strip for its card.
@@ -81,8 +81,8 @@ export default function Home() {
           ))}
         </div>
         <p className={styles.appNote}>
-          Snakes &amp; Ladders is also an Android app. <a href={ANDROID_APK}>Download the APK</a> (9.5 MB) on your
-          phone and open it to install.
+          Snakes &amp; Ladders and Taash are also Android apps. Download <a href={ANDROID_APK}>Snakes &amp; Ladders</a>{" "}
+          (9.5 MB) or <a href={TAASH_APK}>Taash</a> (9.6 MB) on your phone and open it to install.
         </p>
       </section>
 
