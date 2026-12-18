@@ -146,6 +146,13 @@ export const GAMES = [
     tone: "green",
   },
   {
+    href: "/cards",
+    title: "Taash",
+    summary: "Callbreak with three friends, with or without bidding. Sign in with Google and share a six-digit code.",
+    art: "/taash.svg",
+    tone: "maroon",
+  },
+  {
     href: "/games/starforge",
     title: "Starforge",
     summary: "Slide matching matter together and forge your way from dust to a galaxy.",

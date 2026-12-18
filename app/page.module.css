@@ -89,6 +89,10 @@
   background: #143323;
 }
 
+.game[data-tone="maroon"] {
+  background: #5c1624;
+}
+
 .game[data-tone="night"] {
   background: var(--prussian);
 }
@@ -147,6 +151,10 @@
 
 .game[data-tone="green"] .play {
   color: #f4a51c;
+}
+
+.game[data-tone="maroon"] .play {
+  color: #f2a516;
 }
 
 .appNote {
