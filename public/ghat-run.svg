@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- A highway milestone beside a mountain bend (Ghat Run) -->
+  <path d="M0 760 210 430l120 150 210-330 300 420 90-110 94 130v334H0Z" fill="#1f5a5c"/>
+  <path d="M560 1024C600 860 900 850 860 760c-30-66-190-60-150-130h26c-20 60 180 50 230 130 60 100-60 150-40 264Z" fill="#2b3136"/>
+  <path d="M120 960V470a220 220 0 0 1 440 0v490Z" fill="#f4f0e4" stroke="#0a2124" stroke-width="26"/>
+  <path d="M133 560v-90a207 207 0 0 1 414 0v90Z" fill="#f7b916"/>
+  <path d="M258 900 312 640h56l54 260Z" fill="#d7162c"/>
+  <path d="M340 350 440 500h-62l-38-60-38 60h-62Z" fill="#141414"/>
+</svg>

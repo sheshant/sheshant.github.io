@@ -93,6 +93,10 @@
   background: #5c1624;
 }
 
+.game[data-tone="teal"] {
+  background: #0f3f44;
+}
+
 .game[data-tone="night"] {
   background: var(--prussian);
 }
@@ -151,6 +155,10 @@
 
 .game[data-tone="green"] .play {
   color: #f4a51c;
+}
+
+.game[data-tone="teal"] .play {
+  color: #f7b916;
 }
 
 .game[data-tone="maroon"] .play {

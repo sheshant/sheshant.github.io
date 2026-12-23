@@ -154,6 +154,13 @@ export const GAMES = [
     tone: "maroon",
   },
   {
+    href: "/ghat-run",
+    title: "Ghat Run",
+    summary: "Race luxury supercars through monsoon hills, tea gardens, a salt desert and a snowy pass. No sign-in needed.",
+    art: "/ghat-run.svg",
+    tone: "teal",
+  },
+  {
     href: "/games/starforge",
     title: "Starforge",
     summary: "Slide matching matter together and forge your way from dust to a galaxy.",
